@@ -1,7 +1,10 @@
 
 ### motor control
 duckietown github file location <br>
-`dt-duckiebot-interface/packages/wheels_driver/include/wheels_driver/dagu_wheels_driver.py`
+`dt-duckiebot-interface/packages/wheels_driver/include/wheels_driver/dagu_wheels_driver.py` <br>
+
+To run below code, you need to be inside the Docker container(__duckiebot-interface__)<br>
+`$ docker exec -it duckiebot-interface bash`
 ```python                        
 import hat_driver
 import time
