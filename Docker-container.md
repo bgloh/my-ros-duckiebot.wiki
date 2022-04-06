@@ -9,7 +9,7 @@ docker run -it --rm
                 duckietown/dt-ros-commons:ente-amd64  /bin/bash
 
 ```
-- Add ip and hostname of master to `/etc/hosts` file to received messages !
+### Add ip and hostname of master to `/etc/hosts` file to received messages !
 ```bash
 192.168.0.106 duckieironMan.local
 ```
