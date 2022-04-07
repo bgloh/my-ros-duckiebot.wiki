@@ -21,3 +21,23 @@ time.sleep(2)
 leftMotor.set(MotorDirection.RELEASE) #stop
 
 ```
+
+
+# LED control using GPIO
+`$ docker run -it --rm --net host  --privileged duckietown/dt-duckiebot-interface:daffy-arm32v7`
+```python
+mport  RPi.GPIO as GPIO
+import time
+
+PIN = 19
+
+GPIO.setmode(GPIO.BCM)
+GPIO.setup(PIN,GPIO.OUT)
+for i in range(10):
+  print("i:{}".format(i))
+  GPIO.output(PIN,GPIO.HIGH)
+  time.sleep(0.5)
+  GPIO.output(PIN,GPIO.LOW)
+  time.sleep(0.5)
+
+```
