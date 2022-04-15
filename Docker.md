@@ -13,8 +13,8 @@ chocolatey를 설치하셨다면 cmd에 다음 명령어를 쳐주세요.
 
 #### 환경변수 설정
 Powershell에 다음 명령어를 쳐주세요.<br/>
-`$ set-variable -name DISPLAY -value 이더넷 어댑터 IP 주소:0.0` <br>
-이더넷 어댑터 IP주소는 ifconfig를 통해 찾을 수 있습니다.
+`$ set-variable -name DISPLAY -value 내 컴퓨터 IP 주소:0.0` <br>
+IP주소는 ifconfig를 통해 찾을 수 있습니다.
 
 
 ```bash
