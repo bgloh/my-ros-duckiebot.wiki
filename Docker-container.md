@@ -16,8 +16,8 @@ xhost local:root
 
 
 ### Add ip and hostname of master to `/etc/hosts` file to received messages !
-```bash
 192.168.0.106 duckieironMan.local
+```bash
 echo `192.168.0.106 duckieironMan.local` >> /etc/hosts
 ```
 
