@@ -43,3 +43,8 @@ docker run -it --rm -e DISPLAY=$DISPLAY -e QT_X11_NO_MITSHM=1  -v /tmp/.X11-unix
 ```bash
 docker -H duckie@192.168.0.107 build --platform linux/arm  -t bgloh/dt-duckiebot-interface:daffy-arm32v7 .
 ```
+
+### Docker run on remote device
+```bash
+docker -H duckie@192.168.0.107 run  -it --rm --net=host  bgloh/my-ros-duckiebot:daffy-arm32v7  /bin/bash
+```
