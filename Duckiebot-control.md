@@ -1,3 +1,12 @@
+### Access robot from remote pc or Raspberry pi
+1. create container
+```bash
+docker run -it  -e ROS_MASTER_URI=http://192.168.0.107:11311/ -e ROS_IP=192.168.109 --net=host  --rm osrf/ros:noetic-desktop-full
+```
+2. add ip and network name of robot to /etc/hosts to receive the contents of message
+```bash
+echo "192.168.0.107 duckieironman.local">>/etc/hosts
+```
 
 ### motor control
 duckietown github file location <br>
