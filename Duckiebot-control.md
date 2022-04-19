@@ -50,3 +50,31 @@ for i in range(10):
   time.sleep(0.5)
 
 ```
+
+
+
+
+#### LED SERVICE
+`rosservice call /robot1/led_emitter_node/set_pattern "pattern_name: {data: LIGHT_OFF}"`
+
+```bash
+rosservice call /robot1/led_emitter_node/set_custom_pattern "pattern: {color_list: ['green','yellow','pink','cyan','blue'], color_mask: [1,1,1,1,1], frequency: 1.0, frequency_mask: [1,0,1,0,1]}"
+```
+
+ If hostname (i.e. robot name) is ‘duckiebot’
+```bash
+rosservice call /duckiebot/led_emitter_node/set_custom_pattern "pattern: {color_list: ['green','yellow','pink','cyan','blue'], color_mask: [1,1,1,1,1], frequency: 1.0, frequency_mask: [1,0,1,0,1]}"
+```
+```
+rosservice call /duckiebot/led_emitter_node/set_pattern "pattern_name: {data: LIGHT_ON}"
+```
+```
+rosservice call /duckieIronMan/led_emitter_node/set_pattern "pattern_name: {data: GREEN}"
+```
+```
+rosservice call /duckieIronMan/led_emitter_node/set_pattern "pattern_name: {data: LIGHT_OFF}"
+```
+
+```
+rosservice call /duckieIronMan/led_emitter_node/set_custom_pattern "pattern: {color_list: ['green','yellow','pink','cyan','blue'], color_mask: [1,1,1,1,1], frequency: 1.0, frequency_mask: [1,0,1,0,1]}"
+```
