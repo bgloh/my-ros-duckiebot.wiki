@@ -1,3 +1,10 @@
+### USEFUL ROS COMMANDS
+* build a single package: when called from the package directory <br>
+`catkin build --this` <br>
+* clean package <br>
+`catkin clean` <br>
+* Install dependencies ; go to top directory <br>
+`rosdep install --from-paths src --ignore-src -r -y`
 ### ROS INDUSTRIAL TUTORIAL
 [ROS Industrial training materials](https://industrial-training-master.readthedocs.io/en/melodic/index.html)
 
