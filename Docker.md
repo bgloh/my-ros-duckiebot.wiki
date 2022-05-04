@@ -1,4 +1,4 @@
-### How to manage Docker containers and hosts using a Web GUI
+### How to manage Docker containers and hosts using a Web GUI (Portainer)
 - Following instruction is based on the tutorial [How to manage Docker containers and hosts using a Web GUI - Easy Beginners Guide](https://www.youtube.com/watch?v=gQiIVzNc_go)
 - Instructions (tested on Widows with Docker installed)
  1. Create docker volume
