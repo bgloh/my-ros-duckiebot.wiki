@@ -11,6 +11,11 @@
 
 ```
 
+- Edge device configuration -> port 8000 MUST BE OPENED !! <br>
+```bash
+docker run -d -p 8000:8000 -v /var/run/docker.sock:/var/run/docker.sock -v /var/lib/docker/volumes:/var/lib/docker/volumes -v /:/host -v portainer_agent_data:/data     --restart always     -e EDGE=1     -e EDGE_ID=4e93b553-5cae-4bc3-8218-7cf5698bd27b -e EDGE_KEY=aHR0cDovLzE5Mi4xNjguMC4xMDY6OTAwMHwxOTIuMTY4LjAuMTA2OjgwMDB8NWQ6OWU6ODA6MDE6NGE6ODE6ZjQ6ZjE6ZGY6YzE6ZTk6ZTQ6MDU6OGY6YTM6MzR8NQ -e CAP_HOST_MANAGEMENT=1     -e EDGE_INSECURE_POLL=1     --name portainer_edge_agent     portainer/agent:2.11.1
+```
+
 ### How to run rviz on Docker
 
 #### Chocolatey설치
