@@ -1,3 +1,16 @@
+### How to manage Docker containers and hosts using a Web GUI
+- Following instruction is based on the tutorial [How to manage Docker containers and hosts using a Web GUI - Easy Beginners Guide](https://www.youtube.com/watch?v=gQiIVzNc_go)
+- Instructions (tested on Widows with Docker installed)
+ 1. Create docker volume
+```bash
+ docker volume create portainer_data
+```
+ 2. Create a portainer container
+```bash
+ docker run -d -p 8000:8000 -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock  -v portainer_data:/data   portainer/portainer-ce
+
+```
+
 ### How to run rviz on Docker
 
 #### Chocolatey설치
