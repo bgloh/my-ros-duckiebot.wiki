@@ -24,12 +24,13 @@ CLI에 익숙하지 못한 분은 사용하기 힘들 수도 있습니다. ROS�
 예를 들어 rviz나 gazebo 또는 rqt를 사용해야 되는 상황이죠. 이럴때 윈도우에서 x server를 설치해서 GUI를 사용할 수 있습니다.<br/>
 X server를 사용하기 위해서는 먼저 chocolatey를 설치해주는게 편합니다.
 
-#### X server 설치
-chocolatey를 설치하셨다면 cmd에 다음 명령어를 쳐주세요.
-```$ choco install vcxsrv ```
-그리고 설정에서 Disable access control를 체그해줍니다.
+~~#### X server 설치~~
+~~chocolatey를 설치하셨다면 cmd에 다음 명령어를 쳐주세요.~~
+~~```$ choco install vcxsrv ```~~
+~~그리고 설정에서 Disable access control를 체그해줍니다.~~
 
 #### XLaunch 설치
+설정에서 Disable access control를 체그해줍니다.
 
 #### 환경변수 설정
 Powershell에 다음 명령어를 쳐주세요.<br/>
